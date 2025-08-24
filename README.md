@@ -24,8 +24,6 @@
 6. MySQL (An RDBMS that uses SQL)
 7. TCPDF (to generate PDFs)
 
-[![Star History Chart](https://api.star-history.com/svg?repos=kishan0725/Hospital-Management-System&type=Timeline)](https://star-history.com/#kishan0725/Hospital-Management-System&Timeline)
-  
 
 
 
